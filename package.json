@@ -1,0 +1,26 @@
+{
+  "name": "blog",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.17.1",
+    "@nuxtjs/sitemap": "^9.4.1",
+    "better-sqlite3": "^13.2.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^4.4.0",
+    "typescript": "^5.9.3",
+    "vite-plugin-inspect": "^12.1.0",
+    "vue-tsc": "^3.4.5"
+  }
+}
