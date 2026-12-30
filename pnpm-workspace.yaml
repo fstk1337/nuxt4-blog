@@ -1,5 +1,7 @@
 allowBuilds:
   esbuild: true
 permissions:
+  '@nuxtjs/sitemap':
+    skills: true
   vue-router:
     skills: true

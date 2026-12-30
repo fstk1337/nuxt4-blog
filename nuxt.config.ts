@@ -14,4 +14,10 @@ export default defineNuxtConfig({
       link: [{ rel: 'alternate', type: 'application/rss+xml', href: '/rss.xml' }],
     },
   },
+  runtimeConfig: {
+    databaseUrl: process.env.DATABASE_URL ?? '',
+    adminEmail: process.env.ADMIN_EMAIL ?? '',
+    adminPasswordHash: process.env.ADMIN_PASSWORD_HASH ?? '',
+    public: {},
+  }
 })
